@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
 import SpotlightCard from "./components/SpotlightCard.jsx";
 
 const categories = [
@@ -177,6 +177,76 @@ function CategoryCard({ category }) {
     );
 }
 
+function PortfolioLanyard() {
+    const stageRef = useRef(null);
+    const [LanyardView, setLanyardView] = useState(null);
+    const photo = "/images/profiel_celica.jpg";
+
+    useEffect(() => {
+        const probe = document.createElement("canvas");
+        const context = probe.getContext("webgl2");
+        if (!context) return undefined;
+
+        context?.getExtension("WEBGL_lose_context")?.loseContext();
+        let mounted = true;
+
+        const loadLanyard = () => {
+            import("./components/Lanyard.jsx")
+                .then(({ default: Component }) => {
+                    if (mounted) setLanyardView(() => Component);
+                })
+                .catch((error) => {
+                    console.error("Could not load the portfolio Lanyard component.", error);
+                });
+        };
+
+        const stage = stageRef.current;
+        if (!stage || !("IntersectionObserver" in window)) {
+            loadLanyard();
+            return () => {
+                mounted = false;
+            };
+        }
+
+        const observer = new IntersectionObserver((entries) => {
+            if (entries.some((entry) => entry.isIntersecting)) {
+                observer.disconnect();
+                loadLanyard();
+            }
+        }, { rootMargin: "160px" });
+        observer.observe(stage);
+
+        return () => {
+            mounted = false;
+            observer.disconnect();
+        };
+    }, []);
+
+    return (
+        <div className="about-lanyard-stage" ref={stageRef}>
+            {LanyardView ? (
+                <>
+                    <LanyardView
+                        frontImage={photo}
+                        imageFit="cover"
+                        cardColor="#f5f2e9"
+                        finish="glossy"
+                        size={0.62}
+                        strapColor="#272b31"
+                        strapWidth={0.62}
+                        metal="graphite"
+                        intro
+                        interactive
+                    />
+                    <img className="visually-hidden" src={photo} alt="Fleur with her Toyota Celica" />
+                </>
+            ) : (
+                <img className="lanyard-fallback" src={photo} alt="Fleur with her Toyota Celica" />
+            )}
+        </div>
+    );
+}
+
 export default function App() {
     useHomepageEffects();
 
@@ -234,6 +304,10 @@ export default function App() {
                         </div>
                         <div className="col-md-6">
                             <div className="about-image-wrap">
+                                {/* Lanyard experiment paused for now.
+                                <PortfolioLanyard />
+                                <span className="lanyard-hint">Drag to swing · click to flip</span>
+                                */}
                                 <img src="images/profiel_celica.jpg" alt="Fleur with her Toyota Celica" className="img-fluid rounded" />
                                 <span className="image-caption">’00 Toyota Celica · work in progress</span>
                             </div>

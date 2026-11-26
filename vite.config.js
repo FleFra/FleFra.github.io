@@ -13,6 +13,9 @@ const input = Object.fromEntries(
 export default defineConfig({
     base: "/",
     plugins: [react()],
+    resolve: {
+        alias: { "@": resolve(root, "src") }
+    },
     build: {
         rollupOptions: { input }
     }

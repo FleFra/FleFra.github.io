@@ -1,6 +1,6 @@
-## React Bits — SpotlightCard
+## React Bits — SpotlightCard and Lanyard
 
-The SpotlightCard component in `src/components/SpotlightCard.jsx` and its stylesheet are adapted from React Bits by David Haz:
+The SpotlightCard and Lanyard components in `src/components/` and their stylesheets are adapted from React Bits by David Haz:
 https://github.com/DavidHDev/react-bits
 
 MIT + Commons Clause License Condition v1.0
