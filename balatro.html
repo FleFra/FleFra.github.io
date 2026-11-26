@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#176044" />
+    <title>Fleur Spannenberg | Portfolio Run</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="balatro.css" />
+</head>
+<body>
+    <canvas class="paint-background" aria-hidden="true"></canvas>
+    <main class="game-layout" id="top">
+        <aside class="scoreboard" aria-label="Portfolio menu">
+            <section class="hud-panel blind-panel">
+                <h2 class="panel-title">Big Blind</h2>
+                <div class="blind-content">
+                    <div class="blind-token" aria-hidden="true">F<br />S</div>
+                    <div class="blind-goal"><span>PORTFOLIO GOAL</span><strong>FIND YOUR NEXT FAVOURITE</strong></div>
+                </div>
+            </section>
+
+            <section class="hud-panel round-panel">
+                <div class="panel-caption"><span>ROUND SCORE</span><span class="score-diamond" aria-hidden="true">◆</span></div>
+                <div class="score-total"><strong>05</strong><span>project categories<br />in the collection</span></div>
+            </section>
+
+            <section class="hud-panel player-panel">
+                <h2>Fleur Spannenberg</h2>
+                <p>Software developer<br />Enschede · The Netherlands</p>
+                <div class="player-level"><span>PLAYER LEVEL</span><strong>22</strong></div>
+            </section>
+
+            <nav class="menu-buttons" aria-label="Portfolio sections">
+                <a class="menu-button menu-red" href="#about">Run<br />Info</a>
+                <a class="menu-button menu-blue" href="#projects">Projects</a>
+                <a class="menu-button menu-orange" href="index.html">Classic<br />Site</a>
+            </nav>
+
+            <section class="hud-panel mini-stats" aria-label="Portfolio stats">
+                <div><span>GAMES</span><strong>06</strong></div>
+                <div><span>SOFTWARE</span><strong>02</strong></div>
+            </section>
+        </aside>
+
+        <div class="table-area">
+            <header class="table-header">
+                <a class="table-brand" href="#top"><span class="brand-mark">FS</span><span>PORTFOLIO RUN <small>ANTE 01</small></span></a>
+                <nav aria-label="Main navigation">
+                    <a href="#about">About</a>
+                    <a href="#projects">Collection</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+            </header>
+
+            <section class="game-stage" aria-labelledby="hero-title">
+                <div class="joker-heading"><span>YOUR SKILL CARDS</span><span>04 / 04</span></div>
+                <div class="joker-hand" aria-label="Skills">
+                    <div class="joker-card joker-cream"><span class="joker-type">JOKER</span><strong>UNITY</strong><small>GAME DEV</small></div>
+                    <div class="joker-card joker-red"><span class="joker-type">JOKER</span><strong>C#</strong><small>CODE</small></div>
+                    <div class="joker-card joker-blue"><span class="joker-type">JOKER</span><strong>BLENDER</strong><small>3D</small></div>
+                    <div class="joker-card joker-dark"><span class="joker-type">JOKER</span><strong>ASEPRITE</strong><small>PIXEL ART</small></div>
+                </div>
+
+                <div class="hero-copy">
+                    <div class="hero-text">
+                        <p class="eyebrow">SOFTWARE DEVELOPER · GAME MAKER</p>
+                        <h1 id="hero-title">Fleur<br /><span>Spannenberg</span></h1>
+                        <p class="hero-intro">I make games, build things and take the occasional detour for a good photo or a drive.</p>
+                        <a class="hero-button" href="#projects">PLAY MY PROJECTS <span aria-hidden="true">▶</span></a>
+                    </div>
+                    <figure class="profile-card">
+                        <img src="images/profiel_celica.jpg" alt="Fleur with her Toyota Celica" />
+                        <figcaption><span>PLAYER 01</span><strong>FLEUR · LV. 22</strong></figcaption>
+                    </figure>
+                </div>
+
+                <div class="hand-heading" id="projects"><span>CHOOSE YOUR NEXT PROJECT</span><span>5 / 5</span></div>
+                <div class="project-hand">
+                    <a class="project-card card-hearts" href="games.html">
+                        <span class="card-corner">A<br />♥</span><span class="card-suit" aria-hidden="true">♥</span>
+                        <span class="card-category">THE HEARTS</span><strong>Games</strong>
+                        <span class="card-description">Game jams &amp; playable builds</span><span class="card-index">06 PROJECTS ↗</span>
+                    </a>
+                    <a class="project-card card-spades" href="software.html">
+                        <span class="card-corner">K<br />♠</span><span class="card-suit" aria-hidden="true">♠</span>
+                        <span class="card-category">THE SPADES</span><strong>Software</strong>
+                        <span class="card-description">Code, systems &amp; experiments</span><span class="card-index">02 PROJECTS ↗</span>
+                    </a>
+                    <a class="project-card card-clubs" href="3d.html">
+                        <span class="card-corner">Q<br />♣</span><span class="card-suit" aria-hidden="true">♣</span>
+                        <span class="card-category">THE CLUBS</span><strong>3D &amp; Renders</strong>
+                        <span class="card-description">Models, materials &amp; scenes</span><span class="card-index">COMING SOON ↗</span>
+                    </a>
+                    <a class="project-card card-diamonds" href="art.html">
+                        <span class="card-corner">J<br />♦</span><span class="card-suit" aria-hidden="true">♦</span>
+                        <span class="card-category">THE DIAMONDS</span><strong>Pixel art</strong>
+                        <span class="card-description">Sprites &amp; visual studies</span><span class="card-index">COMING SOON ↗</span>
+                    </a>
+                    <a class="project-card card-wild" href="photography.html">
+                        <span class="card-corner">★<br />♥</span><span class="card-suit" aria-hidden="true">◉</span>
+                        <span class="card-category">THE WILD CARD</span><strong>Photography</strong>
+                        <span class="card-description">Cars, places &amp; details</span><span class="card-index">COMING SOON ↗</span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="about-section" id="about">
+                <div class="section-ribbon"><span>RUN INFO</span><span>ABOUT THE PLAYER</span></div>
+                <div class="about-copy">
+                    <h2>A little about me</h2>
+                    <p>I'm a 22-year-old software development student at ROC van Twente in Enschede. At school I mostly focus on game development with Unity and C#, and I love bringing the creative side of a project to life with Blender and Aseprite.</p>
+                    <p>Outside of game development, I enjoy photography, video games and working on my 26-year-old Toyota Celica. There's always something new to learn, make or fix.</p>
+                </div>
+                <div class="about-tags"><span>UNITY</span><span>C#</span><span>BLENDER</span><span>ASEPRITE</span><span>PHOTOGRAPHY</span></div>
+            </section>
+
+            <footer class="table-footer" id="contact">
+                <span>© Fleur Spannenberg</span>
+                <a href="mailto:fleur.spannenberg@gmail.com">EMAIL ↗</a>
+                <a href="https://github.com/flefra" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+                <a class="shader-credit" href="https://reactbits.dev/backgrounds/balatro" target="_blank" rel="noopener noreferrer">BACKGROUND INSPIRED BY REACTBITS ↗</a>
+            </footer>
+        </div>
+    </main>
+    <script src="balatro-background.js" defer></script>
+</body>
+</html>
