@@ -273,7 +273,6 @@ export default function App() {
                         <ul className="navbar-nav ms-auto">
                             <li className="nav-item"><a className="nav-link" href="#about">About</a></li>
                             <li className="nav-item"><a className="nav-link" href="#projects">Projects</a></li>
-                            <li className="nav-item"><a className="nav-link" href="balatro.html">Balatro mode</a></li>
                         </ul>
                     </div>
                 </div>
